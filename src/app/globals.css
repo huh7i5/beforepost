@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+:root {
+  /* Apple HIG Light System Palette */
+  --bg-paper: #f5f5f7;
+  --bg-card: rgba(255, 255, 255, 0.88);
+  --bg-card-solid: #ffffff;
+  --bg-subtle: rgba(118, 118, 128, 0.11);
+  --bg-inset: rgba(118, 118, 128, 0.065);
+
+  --ink-primary: #1d1d1f;
+  --ink-secondary: #6e6e73;
+  --ink-muted: #86868b;
+
+  --border-hairline: rgba(0, 0, 0, 0.065);
+  --border-strong: rgba(0, 0, 0, 0.14);
+
+  /* Apple Semantic Accents */
+  --accent-blue: #0071e3;
+  --accent-blue-hover: #0077ed;
+  --accent-blue-soft: rgba(0, 113, 227, 0.1);
+
+  --accent-vermilion: #d70015;
+  --accent-vermilion-soft: rgba(255, 59, 48, 0.1);
+  --accent-sage: #248a3d;
+  --accent-sage-soft: rgba(52, 199, 89, 0.12);
+  --accent-ochre: #b25000;
+  --accent-ochre-soft: rgba(255, 149, 0, 0.12);
+  --accent-slate: #0066cc;
+  --accent-slate-soft: rgba(0, 113, 227, 0.1);
+
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --shadow-card:
+    0 1px 2px rgba(0, 0, 0, 0.03),
+    0 12px 32px -12px rgba(0, 0, 0, 0.075),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --shadow-card-hover:
+    0 2px 6px rgba(0, 0, 0, 0.04),
+    0 20px 44px -16px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --shadow-segment:
+    0 1px 3px rgba(0, 0, 0, 0.08),
+    0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg-paper);
+  background-image:
+    radial-gradient(ellipse 75% 45% at 50% -8%, rgba(0, 113, 227, 0.065), transparent 65%),
+    radial-gradient(ellipse 45% 35% at 88% 4%, rgba(175, 82, 222, 0.045), transparent 60%),
+    radial-gradient(ellipse 45% 35% at 12% 10%, rgba(255, 149, 0, 0.04), transparent 60%);
+  background-attachment: fixed;
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Apple Frosted Glass Nav */
+.apple-glass-nav {
+  background: rgba(245, 245, 247, 0.76);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Signature Apple Elevated Surface */
+.paper-card {
+  background: var(--bg-card);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-card);
+}
+
+.paper-inset {
+  background: var(--bg-inset);
+}
+
+/* Apple Segmented Control Track & Active Thumb */
+.apple-segment-track {
+  background: rgba(118, 118, 128, 0.1);
+  padding: 3px;
+  border-radius: 9999px;
+}
+
+.apple-segment-active {
+  background: #ffffff;
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-segment);
+}
+
+/* Apple App Squircle Icon */
+.apple-squircle {
+  background: linear-gradient(180deg, #323236 0%, #1d1d1f 100%);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+}
+
+/* Apple Luminous Verdict Pill */
+.verdict-badge {
+  position: relative;
+  backdrop-filter: saturate(160%) blur(12px);
+  box-shadow:
+    0 2px 10px -2px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* Subtle Apple Intelligence calm breathing halo while analyzing */
+@keyframes appleGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(0, 113, 227, 0.14),
+      0 12px 36px -8px rgba(0, 113, 227, 0.18),
+      0 0 28px -6px rgba(175, 82, 222, 0.14);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1.5px rgba(175, 82, 222, 0.2),
+      0 14px 40px -8px rgba(175, 82, 222, 0.22),
+      0 0 32px -6px rgba(0, 113, 227, 0.2);
+  }
+}
+
+.apple-thinking-card {
+  animation: appleGlow 2.8s ease-in-out infinite;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes badgePop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-editorial-in {
+  animation: fadeSlideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-stamp-in {
+  animation: badgePop 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.14);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.24);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "发不发 · BeforePost",
+  "short_name": "发不发",
+  "description": "给高敏感、容易内耗的拧巴人的发前冷静室。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#F5F5F7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
